@@ -4,7 +4,7 @@ Plumbline agent pipeline.
     ingest -> classify -> validate -> deadline -> emit -> schema-gate -> attest
 
 Hard guarantees:
-  * No file is released while any BLOCKER finding is open.
+  * No file is released while any BLOCKER or ERROR finding is open.
   * Every emitted XML is validated against NYSDOL's own published XSD.
   * Nothing is ever auto-certified. The Statement of Compliance is sworn under
     penalty of perjury by a human; the agent prepares it and stops.
@@ -137,7 +137,10 @@ def run(timesheet: str, register: str, projects_path: str, schedule_path: str,
     counts = Counter(f.severity for f in findings)
     back_wages = sum((f.dollars for f in findings if f.dollars), Decimal("0"))
     exposure = sum((d.exposure for d in dstatus), Decimal("0"))
+    # Errors (underpayment, gross/hours mismatch, deduction math) hold the release
+    # exactly like blockers: they are things a human must fix before certifying.
     released = (counts.get("blocker", 0) == 0
+                and counts.get("error", 0) == 0
                 and all(s["valid"] for s in schema_results)
                 and not build_issues)
 

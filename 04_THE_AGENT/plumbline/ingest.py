@@ -53,6 +53,8 @@ HEADER_ALIASES = {
     "hours": "st_hours",
     "othours": "ot_hours", "overtime": "ot_hours",
     "overtimehours": "ot_hours", "ovrtime": "ot_hours",
+    "overtimerate": "ot_rate", "overtimehourlyrate": "ot_rate",
+    "overtimepayrate": "ot_rate",
     "prc": "prc", "prcnumber": "prc", "prcno": "prc", "project": "prc",
     "projectnumber": "prc", "casenumber": "prc", "prevailingratecase": "prc",
     "weekending": "week_ending", "weekendingdate": "week_ending",
@@ -116,6 +118,11 @@ def map_headers(headers: list[str]) -> tuple[dict, list]:
             best = None
             for alias, canon in HEADER_ALIASES.items():
                 if len(alias) >= 4 and (alias in key or key in alias):
+                    # A rate/amount column must never be read as hours: "Overtime
+                    # Rate" contains the alias "overtime" but is not hours.
+                    if (("rate" in key or "amount" in key)
+                            and "rate" not in alias and "amount" not in alias):
+                        continue
                     if best is None or len(alias) > len(best[0]):
                         best = (alias, canon)
             if best:
@@ -198,6 +205,7 @@ class EmployeeWeek:
     postal_code: str = ""
     postal_ext: str = ""
     base_rate: Decimal = D("0")
+    ot_rate: Decimal | None = None   # actual overtime rate, only if the register has one
     gross: Decimal = D("0")
     net: Decimal = D("0")
     deductions: dict = field(default_factory=dict)
@@ -281,6 +289,7 @@ def load(timesheet_path: str, register_path: str):
             postal_code=re.sub(r"\D", "", r.get("postal_code", ""))[:5],
             postal_ext=re.sub(r"\D", "", r.get("postal_ext", ""))[:4],
             base_rate=parse_num(r.get("base_rate")),
+            ot_rate=(parse_num(r.get("ot_rate")) if (r.get("ot_rate") or "").strip() else None),
             gross=parse_num(r.get("gross")), net=parse_num(r.get("net")),
         )
         for f_, label in DEDUCTION_LABELS.items():

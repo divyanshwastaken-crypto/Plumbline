@@ -170,5 +170,86 @@ class TestSharding(unittest.TestCase):
                 self.assertEqual(s.validate(p), [])
 
 
+class TestReviewFixes(unittest.TestCase):
+    """Regression tests for the issues found in the first code review."""
+
+    def _week(self, **kw):
+        from plumbline.ingest import EmployeeWeek, DayEntry
+        we = dt.date(2026, 11, 8)
+        days = kw.pop("days", [DayEntry(dt.date(2026, 11, 2), "ELEC", D("8"), D("0"), "2026001234")])
+        base = dict(employee_id="E1", employee_name="Test Worker", week_ending=we,
+                    ssn_last4="1234", address1="1 Main St", city="Bronx",
+                    postal_code="10460", base_rate=D("30"), gross=D("0"), net=D("0"),
+                    supplements={"Health/Welfare": D("20")}, days=days)
+        base.update(kw)
+        return EmployeeWeek(**base)
+
+    def _check(self, ew, cats, schedule=None):
+        from plumbline.wages import check_employee_week
+        from plumbline.classify import Mapping
+        maps = {code: Mapping(code, cat, 0.99, "auto", "t", []) for code, cat in cats.items()}
+        return check_employee_week(ew, maps, schedule or {})
+
+    def test_overtime_rate_header_is_not_read_as_hours(self):
+        m, _ = ingest.map_headers(["Overtime Rate", "OT Hours", "Overtime Hours", "OT Rate"])
+        self.assertEqual(m["Overtime Rate"], "ot_rate")
+        self.assertEqual(m["OT Rate"], "ot_rate")
+        self.assertEqual(m["OT Hours"], "ot_hours")
+        self.assertEqual(m["Overtime Hours"], "ot_hours")
+
+    def test_real_overtime_rate_is_checked(self):
+        sched = {"Electrician": WageRule("Electrician", D("30"), D("20"))}
+        def codes(ot):
+            f = self._check(self._week(ot_rate=ot), {"ELEC": "Electrician"}, sched)
+            return [x.code for x in f]
+        # base 30 + supp 20: convention A OT = 65.00, convention B OT = 45.00
+        self.assertNotIn("WAG003", codes(D("65.00")))
+        self.assertNotIn("WAG003", codes(D("45.00")))
+        self.assertIn("WAG003", codes(D("52.00")))
+
+    def test_no_overtime_rate_means_no_convention_check(self):
+        sched = {"Electrician": WageRule("Electrician", D("30"), D("20"))}
+        f = self._check(self._week(ot_rate=None), {"ELEC": "Electrician"}, sched)
+        self.assertNotIn("WAG003", [x.code for x in f])
+
+    def test_apprentice_below_journeyman_is_warning_not_error(self):
+        sched = {"Electrician": WageRule("Electrician", D("41.75"), D("26.10"))}
+        f = self._check(self._week(apprentice=True), {"ELEC": "Electrician"}, sched)
+        codes = [x.code for x in f]
+        self.assertIn("APP002", codes)
+        self.assertNotIn("WAG001", codes)
+        f2 = self._check(self._week(apprentice=False), {"ELEC": "Electrician"}, sched)
+        self.assertIn("WAG001", [x.code for x in f2])
+
+    def test_multiple_classifications_in_one_week_warns(self):
+        from plumbline.ingest import DayEntry
+        days = [DayEntry(dt.date(2026, 11, 2), "ELEC", D("4"), D("0"), "2026001234"),
+                DayEntry(dt.date(2026, 11, 3), "LAB", D("4"), D("0"), "2026001234")]
+        f = self._check(self._week(days=days),
+                        {"ELEC": "Electrician", "LAB": "Laborer - Building"})
+        self.assertIn("CLS003", [x.code for x in f])
+
+    def test_error_findings_hold_the_release_gate(self):
+        from plumbline.pipeline import run
+        with tempfile.TemporaryDirectory() as d:
+            def w(name, text):
+                path = os.path.join(d, name)
+                open(path, "w").write(text)
+                return path
+            ts = w("ts.csv", "Employee ID,Work Date,Job Code,Reg Hrs,OT Hrs,PRC\n"
+                   + "".join(f"E1,11/0{i}/2026,ELEC-3,8,0,2026001234\n" for i in range(2, 7)))
+            rg = w("rg.csv", "Employee Name,Employee ID,Week Ending,SSN Last 4,Address,City,State,Zip,"
+                   "Base Rate,Health,Gross,Fed Tax,Net\n"
+                   "Test Worker,E1,11/08/2026,1234,1 Main St,Bronx,NY,10460,30.00,10.00,1600.00,200.00,1400.00\n")
+            pr = w("pr.json", '[{"prc":"2026001234","name":"T","type":"Building","county":"Bronx",'
+                   '"start":"2026-08-03","end":"2026-12-18","weekly_contract":false,'
+                   '"last_filed_week":"2026-11-01"}]')
+            sc = w("sc.json", '{"Electrician":{"base":"41.75","supplement":"26.10"}}')
+            res = run(ts, rg, pr, sc, os.path.join(d, "out"), today=dt.date(2026, 11, 11))
+        self.assertEqual(res["finding_counts"].get("blocker", 0), 0)
+        self.assertGreater(res["finding_counts"].get("error", 0), 0)
+        self.assertEqual(res["release_gate"], "HELD")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

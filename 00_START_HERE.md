@@ -93,7 +93,7 @@ Do not skip this step. Do not build a website. Do not buy a domain. Call twenty 
 
 **Step 6. Get their data.**
 Ask for two files from one payroll week: the payroll register (the money) and the
-timesheet (the hours). Any format — Excel, CSV, PDF export. Tell them they can black out
+timesheet (the hours). Excel or CSV is fine. The tool itself only reads CSV, so save Excel files as CSV first; a PDF export has to be converted to CSV before it can be used. Tell them they can black out
 worker names and SSNs for this first look.
 
 **Step 7. Run it through the tool.**

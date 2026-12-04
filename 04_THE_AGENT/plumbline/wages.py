@@ -164,7 +164,12 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
         supp_paid = sum(ew.supplements.values(), D("0"))
         base_paid = ew.base_rate
         st_rate = money(base_paid + supp_paid)
-        ot_rate = money(D("1.5") * base_paid + supp_paid)
+        # Use the register's real OT rate when it has one. Only then can the OT
+        # convention be checked at all: deriving the rate from base+supp and then
+        # comparing it to the same formula always "matches" and proves nothing.
+        ot_rate_given = ew.ot_rate is not None
+        ot_rate = (money(ew.ot_rate) if ot_rate_given
+                   else money(D("1.5") * base_paid + supp_paid))
 
         if rule is None:
             if cat:
@@ -172,7 +177,14 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
                                  f"No wage schedule line for '{cat}'.",
                                  "Load the PRC schedule for this project's county and type."))
         else:
-            if base_paid + TOL < rule.base:
+            if base_paid + TOL < rule.base and ew.apprentice:
+                f.append(Finding("warning", "APP002", who,
+                                 f"{cat}: apprentice base ${base_paid}/hr is below the "
+                                 f"journeyman schedule ${rule.base}/hr.",
+                                 "Registered apprentices may legitimately earn a percentage of "
+                                 "the journeyman rate. Confirm the apprentice step and rate; "
+                                 "this tool cannot verify apprentice rates."))
+            elif base_paid + TOL < rule.base:
                 short = money(rule.base - base_paid)
                 f.append(Finding("error", "WAG001", who,
                                  f"{cat}: base ${base_paid}/hr is below required ${rule.base}/hr.",
@@ -184,7 +196,13 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
                 credit, note = annualization[ew.employee_id].hourly_credit()
                 credited = money(credit)
                 ann_note = f" (annualized credit: {note})"
-            if credited + TOL < rule.supplement:
+            if credited + TOL < rule.supplement and ew.apprentice:
+                f.append(Finding("warning", "APP003", who,
+                                 f"{cat}: apprentice supplement credit ${credited}/hr is below "
+                                 f"the schedule ${rule.supplement}/hr{ann_note}.",
+                                 "Confirm what supplemental benefits this apprentice must "
+                                 "receive; this tool cannot verify apprentice requirements."))
+            elif credited + TOL < rule.supplement:
                 short = money(rule.supplement - credited)
                 f.append(Finding("error", "WAG002", who,
                                  f"{cat}: supplement credit ${credited}/hr below required "
@@ -192,7 +210,8 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
                                  f"Pay ${short}/hr cash in lieu weekly, or document the plan.",
                                  dollars=money(short * (st_h + ot_h))))
             # overtime consistency under either convention
-            conv, expected = infer_convention(st_rate, ot_rate, base_paid, supp_paid)
+            conv, expected = (infer_convention(st_rate, ot_rate, base_paid, supp_paid)
+                              if ot_rate_given else ("not checked", ot_rate))
             if conv == "unresolved":
                 f.append(Finding("warning", "WAG003", who,
                                  f"{cat}: OT ${ot_rate}/hr matches neither convention "
@@ -214,6 +233,15 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
 
         computed_gross += money(st_h * st_rate + ot_h * ot_rate)
 
+    # ---- more than one classification in one week ----
+    cats = {mappings[c].category for c in codes if mappings.get(c) and mappings[c].category}
+    if len(cats) > 1:
+        f.append(Finding("warning", "CLS003", who,
+                         f"Worked {len(cats)} classifications this week but the register has "
+                         "one base rate.",
+                         "Rates are checked against a single base rate. Verify each "
+                         "classification's rate and hours by hand before certifying."))
+
     # ---- the tie-out that eats hours ----
     if ew.gross and abs(computed_gross - ew.gross) > D("0.05"):
         delta = money(ew.gross - computed_gross)
@@ -234,7 +262,6 @@ def check_employee_week(ew, mappings: dict, schedule: dict,
 
     # ---- apprenticeship ----
     if ew.apprentice:
-        journey = [d for d in ew.days]
         f.append(Finding("info", "APP001", who,
                          "Worker flagged as NYS registered apprentice.",
                          "Verify active registration and the journeyman:apprentice ratio "

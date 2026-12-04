@@ -35,10 +35,12 @@ can see the tool catching them.
 
 ## Run a real customer's files
 
+Input files must be **CSV**. If the customer sends Excel, open it and use Save As > CSV first.
+
 You need four things:
 
 **1. Their timesheet** — hours per worker, per day, with a job/trade code.
-**2. Their payroll register** — gross, net, deductions, pay rate, benefit rates per worker for the week.
+**2. Their payroll register** — gross, net, deductions, pay rate, benefit rates per worker for the week. If the register has an overtime rate column ("OT Rate" or "Overtime Rate"), include it: the tool then checks it against the paid rates. Without one, the overtime-rate check is skipped.
 **3. A project list** — a small JSON file. Copy `fixtures/projects.json` and edit it:
 
 ```json
@@ -82,7 +84,7 @@ Then run the same command pointing at your files.
 
 The **release gate** at the top says either:
 
-- `HELD` — something must be fixed before filing. The report lists what.
+- `HELD` — at least one blocker or error is open. Something must be fixed before filing. The report lists what.
 - `RELEASED_FOR_HUMAN_ATTESTATION` — clean. A human still has to sign and upload it.
 
 Exit code is `2` when held, `0` when released.
