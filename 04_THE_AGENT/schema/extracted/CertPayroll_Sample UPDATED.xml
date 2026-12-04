@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProjectRollup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="NYDOL_CertPayroll.xsd">
+    <prcNumber>1092381092</prcNumber>
+    <weekEndingDate>2025-08-03T00:00:00.000Z</weekEndingDate>
+    <employeeWorkWeeks>
+        <employeeWorkWeek>
+            <employee>
+                <firstName>Steven</firstName>
+                <middleName>Michael</middleName>
+                <lastName>Bradley</lastName>
+                <ssnLast4>0323</ssnLast4>
+                <nysRegisteredApprentice>true</nysRegisteredApprentice>
+                <address>
+                    <address1>123 Main St</address1>
+                    <address2>Apt 1</address2>
+                    <city>Albany</city>
+                    <state>New York</state>
+                    <postalCode>33333</postalCode>
+                    <country>United States</country>
+                </address>
+            </employee>
+            <deductionsGrossEarnings>899.99</deductionsGrossEarnings>
+            <netWages>599.99</netWages>
+            <workWeeks>
+                <workWeek>
+                    <workCategory>Asbestos Worker</workCategory>
+                    <stHourlyRate>35.50</stHourlyRate>
+                    <otHourlyRate>50.50</otHourlyRate>
+                    <days>
+                        <day>
+                            <day>2025-07-28</day>
+                            <standardTimeHours>8.0</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-29</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>1.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-30</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-31</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-01</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-02</day>
+                            <standardTimeHours>8.0</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-03</day>
+                            <standardTimeHours>8.0</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                    </days>
+                </workWeek>
+            </workWeeks>
+            <deductions>
+                <deduction>
+                    <type>Federal Tax</type>
+                    <amount>150.00</amount>
+                </deduction>
+                <deduction>
+                    <type>State Tax</type>
+                    <amount>50.00</amount>
+                </deduction>
+            </deductions>
+            <supplementalPayments>
+                <supplementalPayment>
+                    <type>Other Benefit (Type)</type>
+					<workCategory>Asbestos Worker</workCategory>
+                    <explanation>Health insurance contribution</explanation>
+                    <standardHourlyRate>5.00</standardHourlyRate>
+                    <overtimeHourlyRate>7.50</overtimeHourlyRate>
+                </supplementalPayment>
+            </supplementalPayments>
+        </employeeWorkWeek>
+        <employeeWorkWeek>
+            <employee>
+                <firstName>Emily</firstName>
+                <middleName>Rose</middleName>
+                <lastName>Johnson</lastName>
+                <ssnLast4>1002</ssnLast4>
+                <nysRegisteredApprentice>false</nysRegisteredApprentice>
+                <address>
+                    <address1>124 Main St</address1>
+                    <address2>Apt 2</address2>
+                    <city>Albany</city>
+                    <state>New York</state>
+                    <postalCode>12207</postalCode>
+                    <postalCodeExt>0002</postalCodeExt>
+                    <country>United States</country>
+                </address>
+            </employee>
+            <deductionsGrossEarnings>1500.00</deductionsGrossEarnings>
+            <netWages>1200.00</netWages>
+            <workWeeks>
+                <workWeek>
+                    <workCategory>Boiler Maker – Building</workCategory>
+                    <stHourlyRate>25.00</stHourlyRate>
+                    <otHourlyRate>37.50</otHourlyRate>
+                    <days>
+                    
+                        <day>
+                            <day>2025-07-28</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-29</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>1.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-30</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-07-31</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-01</day>
+                            <standardTimeHours>8.00</standardTimeHours>
+                            <overTimeHours>0.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-02</day>
+                            <standardTimeHours>8.0</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                        <day>
+                            <day>2025-08-03</day>
+                            <standardTimeHours>8.0</standardTimeHours>
+                            <overTimeHours>2.00</overTimeHours>
+                        </day>
+                    </days>
+                </workWeek>
+            </workWeeks>
+            <deductions>
+                <deduction>
+                    <type>Federal Tax</type>
+                    <amount>20.50</amount>
+                </deduction>
+                <deduction>
+                    <type>State Tax</type>
+                    <amount>50.00</amount>
+                </deduction>
+            </deductions>
+            <supplementalPayments>
+                <supplementalPayment>
+                    <type>Other Benefit (Type)</type>
+                    <workCategory>Boiler Maker – Building</workCategory>
+                    <explanation>Health Insurance Benefit</explanation>
+                    <standardHourlyRate>5.00</standardHourlyRate>
+                    <overtimeHourlyRate>7.50</overtimeHourlyRate>
+                </supplementalPayment>
+            </supplementalPayments>
+        </employeeWorkWeek>
+    </employeeWorkWeeks>
+</ProjectRollup>

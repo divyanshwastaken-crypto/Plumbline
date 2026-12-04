@@ -1,0 +1,35 @@
+[
+ {
+  "prc": "2026001234",
+  "name": "Bronx HS Boiler Replacement",
+  "type": "Building",
+  "county": "Bronx",
+  "start": "2026-08-03",
+  "end": "2026-12-18",
+  "awarding_body": "NYC School Construction Authority",
+  "weekly_contract": true,
+  "last_filed_week": "2026-10-11"
+ },
+ {
+  "prc": "2026005678",
+  "name": "Route 9 Culvert Rehabilitation",
+  "type": "Heavy & Highway",
+  "county": "Dutchess",
+  "start": "2026-06-15",
+  "end": "2026-11-30",
+  "awarding_body": "NYS DOT Region 8",
+  "weekly_contract": false,
+  "last_filed_week": "2026-08-30"
+ },
+ {
+  "prc": "2026009012",
+  "name": "Yonkers Library ADA Upgrade",
+  "type": "Building",
+  "county": "Westchester",
+  "start": "2026-10-05",
+  "end": "2027-02-26",
+  "awarding_body": "City of Yonkers",
+  "weekly_contract": false,
+  "last_filed_week": "2026-11-01"
+ }
+]

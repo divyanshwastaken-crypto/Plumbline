@@ -1,0 +1,6 @@
+Employee Name,Emp ID,Week Ending,SSN (last 4),DOB,Registered Apprentice,Address,City,State,Zip,Base Rate,Health/Welfare,Pension,Vacation/Holiday,Gross Earnings,Federal Tax,State Tax,FICA,Net Pay
+Marcus D Whitfield,E001,11/08/2026,4417,,N,1184 Tremont Ave,Bronx,NY,10460,42.00,12.50,9.80,4.20,3098.00,449.21,161.10,237.00,2250.69
+Luis A Ramirez,E002,11/08/2026,9082,,N,77 Alexander St,Yonkers,NY,10701,32.00,11.00,8.25,3.75,2200.00,319.00,114.40,168.30,1598.30
+Dana R Okafor,E003,11/08/2026,,1999-04-12,Y,2 Canarsie Rd,Brooklyn,NY,1123,39.10,14.10,10.20,3.00,2827.90,410.05,147.05,216.33,2054.47
+Peter S Kowalski,E004,11/08/2026,3356,,N,412 Salt Point Tpke,Poughkeepsie,NY,12601,48.00,16.00,11.60,2.00,4316.80,567.94,203.67,299.64,2845.55
+Ana M Ferreira,E005,11/08/2026,7741,,N,95 Huguenot Ave,New Rochelle,NY,10801,36.00,12.00,8.40,2.60,2360.00,342.20,122.72,180.54,1799.54

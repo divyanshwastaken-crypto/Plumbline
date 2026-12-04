@@ -1,0 +1,10 @@
+{
+ "ST rate > $200/hr (implausible unit error)": 360,
+ "ST rate < $1/hr (broken)": 23681,
+ "OT rate BELOW ST rate": 188543,
+ "OT hours > 0 but OT rate = 0": 1293,
+ "Hours > 80 in a week": 168,
+ "Hours > 100 in a week": 15,
+ "Wages = 0 but hours > 0": 2129,
+ "Apprentice flag but Journeyman title mismatch (apprentice rows)": 75776
+}

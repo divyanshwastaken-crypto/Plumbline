@@ -1,0 +1,11 @@
+{
+ "tiers": {
+  "T1-acute": 468,
+  "T2-high-load": 377,
+  "T3-active-filer": 3669,
+  "T4-registered-not-filing": 10860,
+  "EXCLUDE": 34
+ },
+ "matched": 4428,
+ "total": 15408
+}

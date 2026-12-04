@@ -1,0 +1,30 @@
+{
+ "Electrician": {
+  "base": "41.75",
+  "supplement": "26.10"
+ },
+ "Electrician - Teledata": {
+  "base": "35.20",
+  "supplement": "21.40"
+ },
+ "Laborer - Building": {
+  "base": "33.50",
+  "supplement": "22.80"
+ },
+ "Carpenter - Building": {
+  "base": "38.60",
+  "supplement": "25.15"
+ },
+ "Sheetmetal - Building": {
+  "base": "39.10",
+  "supplement": "27.30"
+ },
+ "Operating Engineer - Heavy & Highway": {
+  "base": "47.90",
+  "supplement": "29.60"
+ },
+ "Laborer - Heavy & Highway": {
+  "base": "34.10",
+  "supplement": "23.40"
+ }
+}

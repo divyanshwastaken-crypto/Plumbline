@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProjectRollup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="NYDOL_CertPayroll.xsd">
+  <prcNumber>2026005678</prcNumber>
+  <weekEndingDate>2026-11-08T00:00:00.000Z</weekEndingDate>
+  <employeeWorkWeeks>
+    <employeeWorkWeek>
+      <employee>
+        <firstName>Peter</firstName>
+        <middleName>S</middleName>
+        <lastName>Kowalski</lastName>
+        <ssnLast4>3356</ssnLast4>
+        <nysRegisteredApprentice>false</nysRegisteredApprentice>
+        <address>
+          <address1>412 Salt Point Tpke</address1>
+          <city>Poughkeepsie</city>
+          <state>New York</state>
+          <postalCode>12601</postalCode>
+          <country>United States</country>
+        </address>
+      </employee>
+      <deductionsGrossEarnings>4316.80</deductionsGrossEarnings>
+      <netWages>2845.55</netWages>
+      <workWeeks>
+        <workWeek>
+          <workCategory>Operating Engineer - Heavy &amp; Highway</workCategory>
+          <stHourlyRate>77.60</stHourlyRate>
+          <otHourlyRate>101.60</otHourlyRate>
+          <days>
+            <day>
+              <day>2026-11-02</day>
+              <standardTimeHours>10.00</standardTimeHours>
+              <overTimeHours>2.00</overTimeHours>
+            </day>
+            <day>
+              <day>2026-11-03</day>
+              <standardTimeHours>10.00</standardTimeHours>
+              <overTimeHours>2.00</overTimeHours>
+            </day>
+            <day>
+              <day>2026-11-04</day>
+              <standardTimeHours>10.00</standardTimeHours>
+              <overTimeHours>2.00</overTimeHours>
+            </day>
+            <day>
+              <day>2026-11-05</day>
+              <standardTimeHours>10.00</standardTimeHours>
+              <overTimeHours>2.00</overTimeHours>
+            </day>
+          </days>
+        </workWeek>
+      </workWeeks>
+      <deductions>
+        <deduction>
+          <type>Federal Tax</type>
+          <amount>567.94</amount>
+        </deduction>
+        <deduction>
+          <type>State Tax</type>
+          <amount>203.67</amount>
+        </deduction>
+        <deduction>
+          <type>FICA</type>
+          <amount>299.64</amount>
+        </deduction>
+      </deductions>
+      <supplementalPayments>
+        <supplementalPayment>
+          <type>Health/Welfare</type>
+          <workCategory>Operating Engineer - Heavy &amp; Highway</workCategory>
+          <standardHourlyRate>16.00</standardHourlyRate>
+          <overtimeHourlyRate>16.00</overtimeHourlyRate>
+        </supplementalPayment>
+        <supplementalPayment>
+          <type>Pension</type>
+          <workCategory>Operating Engineer - Heavy &amp; Highway</workCategory>
+          <standardHourlyRate>11.60</standardHourlyRate>
+          <overtimeHourlyRate>11.60</overtimeHourlyRate>
+        </supplementalPayment>
+        <supplementalPayment>
+          <type>Vacation/Holiday</type>
+          <workCategory>Operating Engineer - Heavy &amp; Highway</workCategory>
+          <standardHourlyRate>2.00</standardHourlyRate>
+          <overtimeHourlyRate>2.00</overtimeHourlyRate>
+        </supplementalPayment>
+      </supplementalPayments>
+    </employeeWorkWeek>
+  </employeeWorkWeeks>
+</ProjectRollup>

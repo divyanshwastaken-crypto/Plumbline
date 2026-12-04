@@ -1,0 +1,87 @@
+PLUMBLINE — FILE MANIFEST
+============================================================
+
+Read 00_START_HERE.md first.
+
+[root]
+  00_START_HERE.md                                           7.0 KB
+  01_THE_BRIEF.html                                        562.5 KB
+
+[02_CUSTOMERS]
+  ALL_15408_prospects.csv                                 4706.2 KB
+  CALL_FIRST_468_acute.csv                                 181.7 KB
+  LATER_3669_active_filers.csv                             969.5 KB
+  NEXT_377_high_load.csv                                   105.0 KB
+  NURTURE_10860_not_yet_filing.csv                        3443.3 KB
+
+[03_OUTREACH]
+  CALL_SCRIPT.md                                             4.3 KB
+  OUTREACH_PLAYBOOK.md                                      10.7 KB
+
+[04_THE_AGENT]
+  RUN_ME.md                                                  3.9 KB
+  make_fixtures.py                                           6.7 KB
+
+[04_THE_AGENT/fixtures]
+  expected.json                                              0.6 KB
+  payroll_register.csv                                       0.9 KB
+  projects.json                                              0.8 KB
+  timesheets.csv                                             1.5 KB
+  wage_schedule.json                                         0.5 KB
+
+[04_THE_AGENT/plumbline]
+  __init__.py                                                0.0 KB
+  classify.py                                                9.4 KB
+  cli.py                                                     3.7 KB
+  deadlines.py                                               4.2 KB
+  ingest.py                                                 12.6 KB
+  nyxml.py                                                   7.4 KB
+  pipeline.py                                                6.5 KB
+  report.py                                                  8.4 KB
+  wages.py                                                  12.2 KB
+  xsd.py                                                     6.7 KB
+
+[04_THE_AGENT/schema]
+  NYDOL_CertPayroll.xsd                                      2.4 KB
+  sample.xml                                                 1.2 KB
+
+[04_THE_AGENT/schema/extracted]
+  CertPayroll_Sample UPDATED.xml                             7.6 KB
+  NYDOL_CertPayroll UPDATED.xsd                             32.4 KB
+
+[04_THE_AGENT/tests]
+  test_plumbline.py                                          7.2 KB
+
+[05_SAMPLE_OUTPUT]
+  2026001234_WE_2026-11-08.xml                              13.3 KB
+  2026005678_WE_2026-11-08.xml                               3.2 KB
+  preflight.html                                             8.8 KB
+  preflight.json                                             9.0 KB
+  preflight.md                                               3.9 KB
+
+[06_RESEARCH_DATA]
+  leads.json                                              2869.7 KB
+  monthly.json                                               0.6 KB
+  ot_errors_by_account.json                                  0.8 KB
+  projects.json.gz                                        1900.2 KB
+  projects_enriched.json.gz                               2043.1 KB
+  prospect_summary.json                                      0.2 KB
+  quality_signals.json                                       0.3 KB
+  rate_bands.json                                           49.1 KB
+  registry.json.gz                                        1195.1 KB
+  registry_flags.json                                        0.2 KB
+  top_accounts.json                                         26.7 KB
+  work_categories.json                                      16.1 KB
+
+[06_RESEARCH_DATA/scripts]
+  agg_projects.py                                            1.7 KB
+  analyze1.py                                                2.6 KB
+  analyze_leads.py                                           4.0 KB
+  build_brief.py                                            34.1 KB
+  build_prospects.py                                         6.7 KB
+  probe.py                                                   0.8 KB
+  probe2.py                                                  1.9 KB
+  pull_registry.py                                           2.0 KB
+
+============================================================
+56 files, 17.9 MB uncompressed

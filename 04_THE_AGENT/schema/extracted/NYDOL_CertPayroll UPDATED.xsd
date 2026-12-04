@@ -1,0 +1,377 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+    <!-- XML SCHEMA for electronic New York Certified Payroll Records Version 2.0 -->
+    <xs:element name="ProjectRollup">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="prcNumber">
+                    <xs:annotation>
+                        <xs:documentation>This element contains the PRC number of the Project</xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:minLength value="10"/>
+                            <xs:maxLength value="10"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                <xs:element name="weekEndingDate">
+                    <xs:annotation>
+                        <xs:documentation> This element contains the ending date of the payroll week for this public project. A payroll week is defined as a seven-day work period. Date format is yyyy-mm-dd. For example: 2014-12-25 </xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                        <xs:restriction base="xs:dateTime">
+                            <xs:pattern value="\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                <xs:element name="employeeWorkWeeks">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="employeeWorkWeek" maxOccurs="500">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="employee">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="firstName">
+                                                        <xs:annotation>
+                                                            <xs:documentation>
+                                                                This element contains this worker's first name.
+                                                            </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="1"/>
+                                                                <xs:maxLength value="45"/>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <xs:element name="middleName" minOccurs="0">
+                                                        <xs:annotation>
+                                                            <xs:documentation>
+                                                                This element contains this worker's middle name.
+                                                            </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="0"/>
+                                                                <xs:maxLength value="45"/>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <xs:element name="lastName">
+                                                        <xs:annotation>
+                                                            <xs:documentation>
+                                                                This element contains this worker's last name.
+                                                            </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:minLength value="1"/>
+                                                                <xs:maxLength value="45"/>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <xs:element name="dateOfBirth" minOccurs="0">
+                                                        <xs:annotation>
+                                                            <xs:documentation> This element contains the date of birth for this worker in sequence. Date format is yyyy-mm-dd. For example: 2014-12-25 </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:date"/>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <xs:element name="ssnLast4" minOccurs="0">
+                                                        <xs:annotation>
+                                                            <xs:documentation> This element contains this worker's last 4 digits of their social security number. String format must be a 4-digit number, For example: 1234 and must match name id attribute SSN of "SSN::NAME" </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:pattern value="[0-9]{4}"/>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <xs:element name="nysRegisteredApprentice" type="xs:boolean">
+                                                        <xs:annotation>
+                                                            <xs:documentation> This element indicates if this worker is a registered apprentice in New York City. String format must be either "Y" for Yes or "N" for No. For example: Y </xs:documentation>
+                                                        </xs:annotation>
+                                                    </xs:element>
+                                                    <xs:element name="address">
+                                                        <xs:annotation>
+                                                            <xs:documentation> This element contains the address of this worker in sequence. </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="address1">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="42"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="address2" minOccurs="0">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="42"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="city">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="40"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="state">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> This element contains the state of this worker's address. String format must be the complete, unabbreviated state name. For example: New York </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="50"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="postalCode">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> This element contains the zip code of this worker's address. String format must be a 5-digit number. For example: 94612 </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:pattern value="[0-9]{5}"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="postalCodeExt" minOccurs="0">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> This element contains the zip code of this worker's address. String format must be a 4-digit number. For example: 9461 </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:pattern value="[0-9]{4}"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="country">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="50"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <xs:element name="deductionsGrossEarnings">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:decimal">
+                                                    <xs:maxInclusive value="999999.99"/>
+                                                    <xs:fractionDigits value="2"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="netWages">
+                                            <xs:annotation>
+                                                <xs:documentation> This element contains the U.S. dollar amount paid to the worker this week. </xs:documentation>
+                                            </xs:annotation>
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:decimal">
+                                                    <xs:maxInclusive value="999999.99"/>
+                                                    <xs:fractionDigits value="2"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="workWeeks">
+                                            <xs:annotation>
+                                                <xs:documentation> This element contains the standard federal and state payroll reporting categories of deductions, contributions, and payments. Please refer to accounting if you have questions on each category. </xs:documentation>
+                                            </xs:annotation>
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="workWeek" maxOccurs="unbounded">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="workCategory">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> This element contains this worker's classification. </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="300"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="stHourlyRate">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:decimal">
+                                                                            <xs:maxInclusive value="999.99"/>
+                                                                            <xs:fractionDigits value="2"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="otHourlyRate">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:decimal">
+                                                                            <xs:maxInclusive value="999.99"/>
+                                                                            <xs:fractionDigits value="2"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="days">
+                                                                    <xs:complexType>
+                                                                        <xs:sequence>
+                                                                            <xs:element name="day" maxOccurs="7">
+                                                                                <xs:complexType>
+                                                                                    <xs:sequence>
+                                                                                        <xs:element name="day" type="xs:date"/>
+                                                                                        <xs:element name="standardTimeHours">
+                                                                                            <xs:simpleType>
+                                                                                                <xs:restriction base="xs:decimal">
+                                                                                                    <xs:maxInclusive value="24"/>
+                                                                                                    <xs:fractionDigits value="2"/>
+                                                                                                </xs:restriction>
+                                                                                            </xs:simpleType>
+                                                                                        </xs:element>
+                                                                                        <xs:element name="overTimeHours">
+                                                                                            <xs:simpleType>
+                                                                                                <xs:restriction base="xs:decimal">
+                                                                                                    <xs:maxInclusive value="24"/>
+                                                                                                    <xs:fractionDigits value="2"/>
+                                                                                                </xs:restriction>
+                                                                                            </xs:simpleType>
+                                                                                        </xs:element>
+                                                                                    </xs:sequence>
+                                                                                </xs:complexType>
+                                                                            </xs:element>
+                                                                        </xs:sequence>
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+
+                                        </xs:element>
+                                        <xs:element name="deductions">
+                                            <xs:annotation>
+                                                <xs:documentation> This element contains the standard federal and state payroll reporting categories of deductions, contributions, and payments. Please refer to accounting if you have questions on each category. </xs:documentation>
+                                            </xs:annotation>
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="deduction" nillable="true" minOccurs="0" maxOccurs="10">
+                                                        <xs:annotation>
+                                                            <xs:documentation>
+                                                                This element contains the deduction type and amount.
+                                                            </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="type">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="50"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="amount">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:pattern value="([0-9]{1,4})(\.[0-9]{1,2})?"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <xs:element name="supplementalPayments">
+                                            <xs:annotation>
+                                                <xs:documentation> This element contains the standard federal and state payroll reporting categories of deductions, contributions, and payments. Please refer to accounting if you have questions on each category. </xs:documentation>
+                                            </xs:annotation>
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="supplementalPayment" nillable="true" minOccurs="0" maxOccurs="50">
+                                                        <xs:annotation>
+                                                            <xs:documentation>
+                                                                This element contains the deduction type and amount.
+                                                            </xs:documentation>
+                                                        </xs:annotation>
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="type">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:enumeration value="Health/Welfare"/>
+                                                                            <xs:enumeration value="Vacation/Holiday"/>
+                                                                            <xs:enumeration value="Apprenticeship/Training"/>
+                                                                            <xs:enumeration value="Pension"/>
+                                                                            <xs:enumeration value="Other Benefit (Type)"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="workCategory">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> This element contains this benefit's worker classification. </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="1"/>
+                                                                            <xs:maxLength value="300"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="explanation" minOccurs="0">
+                                                                    <xs:annotation>
+                                                                        <xs:documentation> this element contains notes about this employee's payroll. Details about what deductions, payments and contributions are being paid to this worker. </xs:documentation>
+                                                                    </xs:annotation>
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:string">
+                                                                            <xs:minLength value="0"/>
+                                                                            <xs:maxLength value="256"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="standardHourlyRate">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:decimal">
+                                                                            <xs:maxInclusive value="10000"/>
+                                                                            <xs:fractionDigits value="2"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                                <xs:element name="overtimeHourlyRate">
+                                                                    <xs:simpleType>
+                                                                        <xs:restriction base="xs:decimal">
+                                                                            <xs:maxInclusive value="10000"/>
+                                                                            <xs:fractionDigits value="2"/>
+                                                                        </xs:restriction>
+                                                                    </xs:simpleType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

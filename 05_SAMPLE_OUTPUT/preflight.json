@@ -1,0 +1,344 @@
+{
+ "generated_at": "2026-11-11",
+ "contractor_weeks": 5,
+ "employees": 5,
+ "classification_mappings": [
+  {
+   "code": "CARP",
+   "project_type": "Building",
+   "category": "Carpenter - Building",
+   "confidence": 0.772,
+   "status": "review",
+   "rationale": "Plausible match on 'carpenter' but not decisive (margin 0.264). Confirm the craft and the Building/Heavy & Highway split.",
+   "alternates": [
+    {
+     "category": "Carpenter - Lather",
+     "score": 0.508
+    },
+    {
+     "category": "Carpenter - Draper",
+     "score": 0.508
+    },
+    {
+     "category": "Carpenter - Timberman",
+     "score": 0.486
+    }
+   ]
+  },
+  {
+   "code": "ELEC-3",
+   "project_type": "Building",
+   "category": "Electrician",
+   "confidence": 0.99,
+   "status": "auto",
+   "rationale": "Strong match on 'electrician' for Building project.",
+   "alternates": [
+    {
+     "category": "Electrician - Building/Wireman",
+     "score": 0.598
+    },
+    {
+     "category": "Lineman Electrician - Building",
+     "score": 0.554
+    },
+    {
+     "category": "Electrician - Audio",
+     "score": 0.532
+    }
+   ]
+  },
+  {
+   "code": "LAB",
+   "project_type": "Building",
+   "category": "Laborer - Building",
+   "confidence": 0.751,
+   "status": "review",
+   "rationale": "Plausible match on 'laborer' but not decisive (margin 0.234). Confirm the craft and the Building/Heavy & Highway split.",
+   "alternates": [
+    {
+     "category": "Laborer - Flagman",
+     "score": 0.517
+    },
+    {
+     "category": "Laborer - Asphalt",
+     "score": 0.503
+    },
+    {
+     "category": "Laborer - Concrete",
+     "score": 0.494
+    }
+   ]
+  },
+  {
+   "code": "LV-DATA",
+   "project_type": "Building",
+   "category": "Electrician - Teledata",
+   "confidence": 0.696,
+   "status": "review",
+   "rationale": "Plausible match on 'lv-electrician teledata' but not decisive (margin 0.133). Confirm the craft and the Building/Heavy & Highway split.",
+   "alternates": [
+    {
+     "category": "Lineman Electrician - Teledata",
+     "score": 0.564
+    },
+    {
+     "category": "Electrician - Building/Wireman",
+     "score": 0.522
+    },
+    {
+     "category": "Electrician",
+     "score": 0.51
+    }
+   ]
+  },
+  {
+   "code": "OPER",
+   "project_type": "Heavy & Highway",
+   "category": "Operating Engineer - Heavy & Highway",
+   "confidence": 0.908,
+   "status": "auto",
+   "rationale": "Strong match on 'operating engineer' for Heavy & Highway project.",
+   "alternates": [
+    {
+     "category": "Operating Engineer - Sewer",
+     "score": 0.653
+    },
+    {
+     "category": "Operating Engineer - Mixers",
+     "score": 0.647
+    },
+    {
+     "category": "Operating Engineer - Tunnel",
+     "score": 0.647
+    }
+   ]
+  },
+  {
+   "code": "SM-SHOP",
+   "project_type": "Building",
+   "category": "Sheetmetal - Building",
+   "confidence": 0.677,
+   "status": "review",
+   "rationale": "Plausible match on 'sheetmetal-shop' but not decisive (margin 0.278). Confirm the craft and the Building/Heavy & Highway split.",
+   "alternates": [
+    {
+     "category": "Sheetmetal - Residential",
+     "score": 0.399
+    },
+    {
+     "category": "Sheetmetal - Sign Erector",
+     "score": 0.365
+    },
+    {
+     "category": "Sheetmetal - Polyresin & Fiberglass",
+     "score": 0.306
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "severity": "warning",
+   "code": "CLS002",
+   "employee": "Luis A Ramirez (E002)",
+   "message": "Job code 'CARP' -> 'Carpenter - Building' at 77% confidence.",
+   "fix": "Human must confirm the craft and Building vs Heavy & Highway.",
+   "dollars": null
+  },
+  {
+   "severity": "warning",
+   "code": "CLS002",
+   "employee": "Luis A Ramirez (E002)",
+   "message": "Job code 'LAB' -> 'Laborer - Building' at 75% confidence.",
+   "fix": "Human must confirm the craft and Building vs Heavy & Highway.",
+   "dollars": null
+  },
+  {
+   "severity": "error",
+   "code": "WAG001",
+   "employee": "Luis A Ramirez (E002)",
+   "message": "Carpenter - Building: base $32.00/hr is below required $38.60/hr.",
+   "fix": "Raise base by $6.60/hr and pay back wages.",
+   "dollars": "105.60"
+  },
+  {
+   "severity": "error",
+   "code": "WAG002",
+   "employee": "Luis A Ramirez (E002)",
+   "message": "Carpenter - Building: supplement credit $23.00/hr below required $25.15/hr.",
+   "fix": "Pay $2.15/hr cash in lieu weekly, or document the plan.",
+   "dollars": "34.40"
+  },
+  {
+   "severity": "error",
+   "code": "WAG001",
+   "employee": "Luis A Ramirez (E002)",
+   "message": "Laborer - Building: base $32.00/hr is below required $33.50/hr.",
+   "fix": "Raise base by $1.50/hr and pay back wages.",
+   "dollars": "36.00"
+  },
+  {
+   "severity": "blocker",
+   "code": "ID003",
+   "employee": "Dana R Okafor (E003)",
+   "message": "Postal code '1123' invalid.",
+   "fix": "Must be exactly 5 digits.",
+   "dollars": null
+  },
+  {
+   "severity": "warning",
+   "code": "CLS002",
+   "employee": "Dana R Okafor (E003)",
+   "message": "Job code 'SM-SHOP' -> 'Sheetmetal - Building' at 68% confidence.",
+   "fix": "Human must confirm the craft and Building vs Heavy & Highway.",
+   "dollars": null
+  },
+  {
+   "severity": "info",
+   "code": "APP001",
+   "employee": "Dana R Okafor (E003)",
+   "message": "Worker flagged as NYS registered apprentice.",
+   "fix": "Verify active registration and the journeyman:apprentice ratio for this craft on this project.",
+   "dollars": null
+  },
+  {
+   "severity": "error",
+   "code": "REC001",
+   "employee": "Peter S Kowalski (E004)",
+   "message": "Register gross $4316.80 vs hours x rates $3916.80 (difference $400.00).",
+   "fix": "Reconcile timesheet hours/classifications to the payroll register before certifying.",
+   "dollars": null
+  },
+  {
+   "severity": "error",
+   "code": "REC003",
+   "employee": "Peter S Kowalski (E004)",
+   "message": "Gross $4316.80 - deductions $1071.25 != net $2845.55.",
+   "fix": "Add the missing deduction lines (FICA, SDI, union dues, etc.).",
+   "dollars": null
+  },
+  {
+   "severity": "warning",
+   "code": "CLS002",
+   "employee": "Ana M Ferreira (E005)",
+   "message": "Job code 'LV-DATA' -> 'Electrician - Teledata' at 70% confidence.",
+   "fix": "Human must confirm the craft and Building vs Heavy & Highway.",
+   "dollars": null
+  },
+  {
+   "severity": "error",
+   "code": "REC003",
+   "employee": "Ana M Ferreira (E005)",
+   "message": "Gross $2360.00 - deductions $645.46 != net $1799.54.",
+   "fix": "Add the missing deduction lines (FICA, SDI, union dues, etc.).",
+   "dollars": null
+  }
+ ],
+ "finding_counts": {
+  "warning": 4,
+  "error": 6,
+  "blocker": 1,
+  "info": 1
+ },
+ "back_wage_exposure": "176.00",
+ "deadline_status": [
+  {
+   "prc": "2026005678",
+   "project_name": "Route 9 Culvert Rehabilitation",
+   "cadence": "30-day (statutory)",
+   "period_end": "2026-09-13",
+   "due_date": "2026-09-13",
+   "grace_ends": "2026-09-27",
+   "days_overdue": 59,
+   "penalty_days": 45,
+   "exposure": "4500",
+   "state": "overdue",
+   "note": "2 closed period(s) unfiled since 2026-09-13."
+  },
+  {
+   "prc": "2026001234",
+   "project_name": "Bronx HS Boiler Replacement",
+   "cadence": "weekly (contract)",
+   "period_end": "2026-10-12",
+   "due_date": "2026-10-12",
+   "grace_ends": "2026-10-26",
+   "days_overdue": 30,
+   "penalty_days": 16,
+   "exposure": "1600",
+   "state": "overdue",
+   "note": "5 closed period(s) unfiled since 2026-10-12."
+  },
+  {
+   "prc": "2026009012",
+   "project_name": "Yonkers Library ADA Upgrade",
+   "cadence": "30-day (statutory)",
+   "period_end": "2026-11-04",
+   "due_date": "2026-11-04",
+   "grace_ends": "2026-11-18",
+   "days_overdue": 7,
+   "penalty_days": 0,
+   "exposure": "0",
+   "state": "in_grace",
+   "note": ""
+  }
+ ],
+ "filing_penalty_exposure": "6100",
+ "emitted_files": [
+  "2026001234_WE_2026-11-08.xml",
+  "2026005678_WE_2026-11-08.xml"
+ ],
+ "schema_validation": [
+  {
+   "file": "2026001234_WE_2026-11-08.xml",
+   "errors": [
+    "/ProjectRollup/employeeWorkWeeks/employeeWorkWeek/employee/address/postalCode: '1123' does not match pattern [0-9]{5}"
+   ],
+   "valid": false
+  },
+  {
+   "file": "2026005678_WE_2026-11-08.xml",
+   "errors": [],
+   "valid": true
+  }
+ ],
+ "build_issues": [],
+ "ingest_meta": {
+  "timesheet_headers": {
+   "Employee": "employee_name",
+   "Emp ID": "employee_id",
+   "Work Date": "work_date",
+   "Job Cost Code": "job_code",
+   "Reg Hrs": "st_hours",
+   "OT Hrs": "ot_hours",
+   "PRC #": "prc"
+  },
+  "register_headers": {
+   "Employee Name": "employee_name",
+   "Emp ID": "employee_id",
+   "Week Ending": "week_ending",
+   "SSN (last 4)": "ssn_last4",
+   "DOB": "dob",
+   "Registered Apprentice": "apprentice",
+   "Address": "address1",
+   "City": "city",
+   "State": "state_name",
+   "Zip": "postal_code",
+   "Base Rate": "base_rate",
+   "Health/Welfare": "health_rate",
+   "Pension": "pension_rate",
+   "Vacation/Holiday": "vacation_rate",
+   "Gross Earnings": "gross",
+   "Federal Tax": "fed_tax",
+   "State Tax": "state_tax",
+   "FICA": "fica",
+   "Net Pay": "net"
+  },
+  "unmapped_timesheet": [],
+  "unmapped_register": [],
+  "orphan_hours": []
+ },
+ "ingest_issues": [],
+ "release_gate": "HELD",
+ "attestation_required": true,
+ "note": "Agent prepares and pre-flights. A human must sign the Statement of Compliance under penalty of perjury. Nothing is auto-submitted."
+}

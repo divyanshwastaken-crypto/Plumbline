@@ -1,0 +1,938 @@
+[
+ {
+  "work_category": "Laborer - Heavy & Highway",
+  "n": "227951"
+ },
+ {
+  "work_category": "Operating Engineer - Heavy & Highway",
+  "n": "125826"
+ },
+ {
+  "work_category": "Electrician",
+  "n": "125429"
+ },
+ {
+  "work_category": "Carpenter - Building",
+  "n": "90935"
+ },
+ {
+  "work_category": "Laborer - Building",
+  "n": "87408"
+ },
+ {
+  "work_category": "Teamster - Heavy & Highway",
+  "n": "43920"
+ },
+ {
+  "work_category": "Sheetmetal - Building",
+  "n": "38658"
+ },
+ {
+  "work_category": "Plumber - Pipefitter",
+  "n": "37164"
+ },
+ {
+  "work_category": "Roofer - Building",
+  "n": "36875"
+ },
+ {
+  "work_category": "Carpenter - Heavy & Highway",
+  "n": "24430"
+ },
+ {
+  "work_category": "Plumber",
+  "n": "21442"
+ },
+ {
+  "work_category": "Ironworker - Structural",
+  "n": "21433"
+ },
+ {
+  "work_category": "Painter - Brush/Roller/Spray",
+  "n": "17677"
+ },
+ {
+  "work_category": "Operating Engineer - Building",
+  "n": "16846"
+ },
+ {
+  "work_category": "Electrician - Building/Wireman",
+  "n": "15562"
+ },
+ {
+  "work_category": "Electrician - Heavy & Highway",
+  "n": "14241"
+ },
+ {
+  "work_category": "Mason - Building",
+  "n": "14121"
+ },
+ {
+  "work_category": "Steamfitter - HVAC Mechanic",
+  "n": "13032"
+ },
+ {
+  "work_category": "Carpenter - Acoustic/Drywall",
+  "n": "12667"
+ },
+ {
+  "work_category": "Laborer - Flagman",
+  "n": "12417"
+ },
+ {
+  "work_category": "Insulator - Heat & Frost - Insulator",
+  "n": "12119"
+ },
+ {
+  "work_category": "Glazier - Building",
+  "n": "12075"
+ },
+ {
+  "work_category": "Teamster - All Dump Trucks",
+  "n": "11718"
+ },
+ {
+  "work_category": "Ironworker - Heavy & Highway",
+  "n": "10187"
+ },
+ {
+  "work_category": "Asbestos Worker",
+  "n": "9330"
+ },
+ {
+  "work_category": "Laborer - Asbestos/Hazardous Waste Removal",
+  "n": "9251"
+ },
+ {
+  "work_category": "Mason - Heavy & Highway",
+  "n": "9048"
+ },
+ {
+  "work_category": "Mason - Brick/Block layer",
+  "n": "8853"
+ },
+ {
+  "work_category": "Plumber - HVAC/Refrigeration",
+  "n": "8215"
+ },
+ {
+  "work_category": "Laborer - Line Striping",
+  "n": "8167"
+ },
+ {
+  "work_category": "Laborer - Asphalt",
+  "n": "7769"
+ },
+ {
+  "work_category": "Laborer - Concrete",
+  "n": "7498"
+ },
+ {
+  "work_category": "Lineman Electrician - Installer/Repairman",
+  "n": "6686"
+ },
+ {
+  "work_category": "Mason - Tile Setter",
+  "n": "6246"
+ },
+ {
+  "work_category": "Electrician - Teledata",
+  "n": "6195"
+ },
+ {
+  "work_category": "Painter - Drywall Taper",
+  "n": "6169"
+ },
+ {
+  "work_category": "Survey Crew - Construction",
+  "n": "5934"
+ },
+ {
+  "work_category": "Mason - Cement Finisher",
+  "n": "5571"
+ },
+ {
+  "work_category": "Steamfitter - HVAC Piping",
+  "n": "5474"
+ },
+ {
+  "work_category": "Plumber - Building",
+  "n": "5449"
+ },
+ {
+  "work_category": "Laborer - Mason Tender",
+  "n": "5191"
+ },
+ {
+  "work_category": "Lineman Electrician - Groundman",
+  "n": "5165"
+ },
+ {
+  "work_category": "Laborer - Demolition",
+  "n": "4950"
+ },
+ {
+  "work_category": "Operating Engineer - Backhoes/All Types",
+  "n": "4950"
+ },
+ {
+  "work_category": "Plumber - Steam/Sprinkler fitter",
+  "n": "4882"
+ },
+ {
+  "work_category": "Ironworker - Fence Erector",
+  "n": "4874"
+ },
+ {
+  "work_category": "Operating Engineer - Excavation",
+  "n": "4845"
+ },
+ {
+  "work_category": "Laborer - Residential",
+  "n": "4772"
+ },
+ {
+  "work_category": "Ironworker - Ornamental",
+  "n": "4536"
+ },
+ {
+  "work_category": "Painter - Bridge/Structural Steel",
+  "n": "4402"
+ },
+ {
+  "work_category": "Laborer - Excavating",
+  "n": "4388"
+ },
+ {
+  "work_category": "Electrician - HVAC Controls",
+  "n": "4223"
+ },
+ {
+  "work_category": "Carpenter - Floor Coverer",
+  "n": "3887"
+ },
+ {
+  "work_category": "Plumber - Maintenance",
+  "n": "3858"
+ },
+ {
+  "work_category": "Mason - Tile Finisher",
+  "n": "3773"
+ },
+ {
+  "work_category": "Lineman Electrician - Teledata",
+  "n": "3770"
+ },
+ {
+  "work_category": "Ironworker - Lather/Reinforcing",
+  "n": "3733"
+ },
+ {
+  "work_category": "Teamster - Aggregate Delivery",
+  "n": "3607"
+ },
+ {
+  "work_category": "Sprinkler Fitter",
+  "n": "3196"
+ },
+ {
+  "work_category": "Elevator Constructor - Maintenance",
+  "n": "3152"
+ },
+ {
+  "work_category": "Lineman Electrician - Heavy & Highway",
+  "n": "2877"
+ },
+ {
+  "work_category": "Teamster - Asphalt Delivery",
+  "n": "2838"
+ },
+ {
+  "work_category": "Laborer - Formsetter",
+  "n": "2505"
+ },
+ {
+  "work_category": "Electrician - Fire Alarm",
+  "n": "2494"
+ },
+ {
+  "work_category": "Laborer - Pipe Layer",
+  "n": "2345"
+ },
+ {
+  "work_category": "Electrician - Maintenance",
+  "n": "2269"
+ },
+ {
+  "work_category": "Laborer - Shoveler",
+  "n": "2256"
+ },
+ {
+  "work_category": "Painter - Line Striping",
+  "n": "2121"
+ },
+ {
+  "work_category": "Operating Engineer - Road Paver",
+  "n": "1971"
+ },
+ {
+  "work_category": "Lineman Electrician - Traffic Signals and Controls",
+  "n": "1941"
+ },
+ {
+  "work_category": "Carpenter - Dock Builder",
+  "n": "1752"
+ },
+ {
+  "work_category": "Operating Engineer - Rollers / All Types",
+  "n": "1738"
+ },
+ {
+  "work_category": "Carpenter - Floor Layer",
+  "n": "1712"
+ },
+ {
+  "work_category": "Ironworker - Curtin Wall Installer",
+  "n": "1608"
+ },
+ {
+  "work_category": "Mason - Pointer/Caulker/Cleaner",
+  "n": "1606"
+ },
+ {
+  "work_category": "Carpenter - Artificial Turf",
+  "n": "1602"
+ },
+ {
+  "work_category": "Carpenter - Concrete Form Work",
+  "n": "1590"
+ },
+ {
+  "work_category": "Millwright - Heavy & Highway",
+  "n": "1558"
+ },
+ {
+  "work_category": "Electrician - Pump/Tank Work",
+  "n": "1537"
+ },
+ {
+  "work_category": "Operating Engineer - Cranes/All Types",
+  "n": "1472"
+ },
+ {
+  "work_category": "Survey Crew - Consulting",
+  "n": "1405"
+ },
+ {
+  "work_category": "Plumber - Pump and Tank",
+  "n": "1356"
+ },
+ {
+  "work_category": "Teamster - Single Axle Dump Trucks",
+  "n": "1262"
+ },
+ {
+  "work_category": "Plumber - Heavy & Highway",
+  "n": "1251"
+ },
+ {
+  "work_category": "Laborer - Small Equipment Operator",
+  "n": "1112"
+ },
+ {
+  "work_category": "Lineman Electrician - Tree Trimmer",
+  "n": "1106"
+ },
+ {
+  "work_category": "Elevator Constructor - Building",
+  "n": "1051"
+ },
+ {
+  "work_category": "Lineman Electrician - Building",
+  "n": "1020"
+ },
+ {
+  "work_category": "Asbestos Worker - Insulator",
+  "n": "1000"
+ },
+ {
+  "work_category": "Millwright - Building",
+  "n": "999"
+ },
+ {
+  "work_category": "Lineman Electrician - Flagman",
+  "n": "952"
+ },
+ {
+  "work_category": "Lineman Electrician - Digging Machine Operator",
+  "n": "920"
+ },
+ {
+  "work_category": "Painter - Linerman Thermoplastic",
+  "n": "893"
+ },
+ {
+  "work_category": "Ironworker - Metal Window Installer",
+  "n": "890"
+ },
+ {
+  "work_category": "Operating Engineer - Pump Truck (Sewer Jet or Similar)",
+  "n": "843"
+ },
+ {
+  "work_category": "Asbestos Worker - Removal",
+  "n": "835"
+ },
+ {
+  "work_category": "Laborer - Screedman",
+  "n": "825"
+ },
+ {
+  "work_category": "Carpenter - Millwright",
+  "n": "804"
+ },
+ {
+  "work_category": "Lineman Electrician - Groundman Truck Driver",
+  "n": "731"
+ },
+ {
+  "work_category": "Asbestos Worker - Hazardous",
+  "n": "647"
+ },
+ {
+  "work_category": "Steamfitter - Oil/Stroke Mechanic",
+  "n": "645"
+ },
+ {
+  "work_category": "Operating Engineer - Maintenance",
+  "n": "636"
+ },
+ {
+  "work_category": "Electrician - Security System",
+  "n": "613"
+ },
+ {
+  "work_category": "Operating Engineer - Boom/All Types",
+  "n": "602"
+ },
+ {
+  "work_category": "Carpenter - Carpet Layer",
+  "n": "586"
+ },
+ {
+  "work_category": "Asbestos Worker - Abatement Only",
+  "n": "585"
+ },
+ {
+  "work_category": "Operating Engineer - Front Loaders",
+  "n": "576"
+ },
+ {
+  "work_category": "Plasterer - Building",
+  "n": "562"
+ },
+ {
+  "work_category": "Trash and Refuse Removal - Transfer Station",
+  "n": "557"
+ },
+ {
+  "work_category": "Carpenter - Dry Wall Applicator",
+  "n": "549"
+ },
+ {
+  "work_category": "Laborer - Toxic Material Handler",
+  "n": "538"
+ },
+ {
+  "work_category": "Lineman Electrician - Equipment Operator",
+  "n": "522"
+ },
+ {
+  "work_category": "Painter - Heavy & Highway",
+  "n": "520"
+ },
+ {
+  "work_category": "Carpenter - Piledriver",
+  "n": "517"
+ },
+ {
+  "work_category": "Lineman Electrician - Truck Driver",
+  "n": "482"
+ },
+ {
+  "work_category": "Carpenter - Timberman",
+  "n": "467"
+ },
+ {
+  "work_category": "Ironworker - Derrick/Rigger",
+  "n": "427"
+ },
+ {
+  "work_category": "Teamster - Demolition/Debris Removal",
+  "n": "415"
+ },
+ {
+  "work_category": "Broadband - Field Tech",
+  "n": "410"
+ },
+ {
+  "work_category": "Mason - Plasterer",
+  "n": "396"
+ },
+ {
+  "work_category": "Laborer - Micro Paver",
+  "n": "383"
+ },
+ {
+  "work_category": "Mason - Stone",
+  "n": "374"
+ },
+ {
+  "work_category": "Teamster - Flatboy Material Trucks",
+  "n": "352"
+ },
+ {
+  "work_category": "Roofer - Asbestos Abatement",
+  "n": "343"
+ },
+ {
+  "work_category": "Steamfitter - Refrigeration Mechanic",
+  "n": "325"
+ },
+ {
+  "work_category": "Plumber - Job/Alternations",
+  "n": "309"
+ },
+ {
+  "work_category": "Mason - Terrazzo Finisher",
+  "n": "302"
+ },
+ {
+  "work_category": "Elevator Constructor - Maintenance Helper",
+  "n": "299"
+ },
+ {
+  "work_category": "Carpenter - Certified Welder",
+  "n": "297"
+ },
+ {
+  "work_category": "Operating Engineer - Roller (5 Tons or Under)",
+  "n": "295"
+ },
+ {
+  "work_category": "Painter - Tank",
+  "n": "292"
+ },
+ {
+  "work_category": "Teamster - Sewer/Water",
+  "n": "282"
+ },
+ {
+  "work_category": "Welder - As Per Trade",
+  "n": "270"
+ },
+ {
+  "work_category": "Electrician - Audio",
+  "n": "261"
+ },
+ {
+  "work_category": "Ironworker - Rodman",
+  "n": "247"
+ },
+ {
+  "work_category": "Electrician - Cabler",
+  "n": "241"
+ },
+ {
+  "work_category": "Painter - Paper Hanger/Wallcovering",
+  "n": "240"
+ },
+ {
+  "work_category": "Glazier - High Rise",
+  "n": "234"
+ },
+ {
+  "work_category": "Operating Engineer - Drills/All Types",
+  "n": "218"
+ },
+ {
+  "work_category": "Operating Engineer - Well Driller",
+  "n": "212"
+ },
+ {
+  "work_category": "Operating Engineer - Graders",
+  "n": "208"
+ },
+ {
+  "work_category": "Ironworker - Guide Rail Installation",
+  "n": "207"
+ },
+ {
+  "work_category": "Painter - Lead Abatement",
+  "n": "201"
+ },
+ {
+  "work_category": "Operating Engineer - Loader (Over 6 Yards)",
+  "n": "193"
+ },
+ {
+  "work_category": "Painter - Power Tool",
+  "n": "178"
+ },
+ {
+  "work_category": "Trash and Refuse Removal - Landfill",
+  "n": "177"
+ },
+ {
+  "work_category": "Ironworker - Precast Concrete",
+  "n": "151"
+ },
+ {
+  "work_category": "Laborer - Bridges Only",
+  "n": "147"
+ },
+ {
+  "work_category": "Mason - Terrazzo Setter",
+  "n": "143"
+ },
+ {
+  "work_category": "Mason - Fireproofer",
+  "n": "138"
+ },
+ {
+  "work_category": "Painter - Epoxy",
+  "n": "133"
+ },
+ {
+  "work_category": "Boiler Maker - Building",
+  "n": "133"
+ },
+ {
+  "work_category": "Laborer - Tunnel",
+  "n": "126"
+ },
+ {
+  "work_category": "Operating Engineer - Marine Construction",
+  "n": "119"
+ },
+ {
+  "work_category": "Sheetmetal - Polyresin & Fiberglass",
+  "n": "113"
+ },
+ {
+  "work_category": "Insulator - Heat & Frost - Asbestos Worker",
+  "n": "108"
+ },
+ {
+  "work_category": "Lineman Electrician - Cable Splicer",
+  "n": "103"
+ },
+ {
+  "work_category": "Carpenter - Diver Wet Day",
+  "n": "98"
+ },
+ {
+  "work_category": "Mason - Marble/Slate",
+  "n": "95"
+ },
+ {
+  "work_category": "Broadband - Installation",
+  "n": "90"
+ },
+ {
+  "work_category": "Electrician - Highway and Street Lighting",
+  "n": "89"
+ },
+ {
+  "work_category": "Operating Engineer - Cherry Picker (Over 20 Tons)",
+  "n": "85"
+ },
+ {
+  "work_category": "Laborer - Seal Coater",
+  "n": "85"
+ },
+ {
+  "work_category": "Teamster - Road Oilers",
+  "n": "84"
+ },
+ {
+  "work_category": "Teamster - Pick-ups",
+  "n": "83"
+ },
+ {
+  "work_category": "Lineman Electrician - Mechanic First Class",
+  "n": "73"
+ },
+ {
+  "work_category": "Carpenter - Soft Floor Layer",
+  "n": "63"
+ },
+ {
+  "work_category": "Sheetmetal - Heavy & Highway",
+  "n": "62"
+ },
+ {
+  "work_category": "Carpenter - Residential",
+  "n": "58"
+ },
+ {
+  "work_category": "Elevator Constructor - Heavy & Highway",
+  "n": "55"
+ },
+ {
+  "work_category": "Operating Engineer - Concrete Barrier Transfer Vehicle",
+  "n": "42"
+ },
+ {
+  "work_category": "Teamster - Residential",
+  "n": "42"
+ },
+ {
+  "work_category": "Mason - Mosaic",
+  "n": "38"
+ },
+ {
+  "work_category": "Sheetmetal - Residential",
+  "n": "36"
+ },
+ {
+  "work_category": "Operating Engineer - Boring Machine/All Types",
+  "n": "36"
+ },
+ {
+  "work_category": "Operating Engineer - Trenchless Pipeline Rehabilitation",
+  "n": "35"
+ },
+ {
+  "work_category": "Teamster - Fuel Trucks on the Site",
+  "n": "33"
+ },
+ {
+  "work_category": "Glazier - Heavy & Highway",
+  "n": "32"
+ },
+ {
+  "work_category": "Plumber - Water Treatment",
+  "n": "32"
+ },
+ {
+  "work_category": "Roofer - Residential",
+  "n": "30"
+ },
+ {
+  "work_category": "Laborer - Tool Operator",
+  "n": "29"
+ },
+ {
+  "work_category": "Operating Engineer - Pipeline",
+  "n": "26"
+ },
+ {
+  "work_category": "Painter - Residential",
+  "n": "26"
+ },
+ {
+  "work_category": "Laborer - Blaster",
+  "n": "19"
+ },
+ {
+  "work_category": "Operating Engineer - Helicopter Pilot",
+  "n": "19"
+ },
+ {
+  "work_category": "Insulator - Heat & Frost - Hazardous",
+  "n": "17"
+ },
+ {
+  "work_category": "Operating Engineer - Sewer",
+  "n": "17"
+ },
+ {
+  "work_category": "Operating Engineer - Dredges/All Types",
+  "n": "17"
+ },
+ {
+  "work_category": "Carpenter - Marine Construction",
+  "n": "16"
+ },
+ {
+  "work_category": "Painter - Sand Blasting",
+  "n": "16"
+ },
+ {
+  "work_category": "Ironworker - Residential",
+  "n": "14"
+ },
+ {
+  "work_category": "Teamster - Euclids or Similar Equipment",
+  "n": "13"
+ },
+ {
+  "work_category": "Operating Engineer - Steel Erection",
+  "n": "13"
+ },
+ {
+  "work_category": "Plumber - Residential",
+  "n": "13"
+ },
+ {
+  "work_category": "Survey Crew - Residential",
+  "n": "13"
+ },
+ {
+  "work_category": "Laborer - Laser Operator",
+  "n": "12"
+ },
+ {
+  "work_category": "Teamster - Concrete Delivery",
+  "n": "12"
+ },
+ {
+  "work_category": "Glazier - Auto Door",
+  "n": "12"
+ },
+ {
+  "work_category": "Glazier - Swing Stage",
+  "n": "11"
+ },
+ {
+  "work_category": "Plasterer - Heavy & Highway",
+  "n": "11"
+ },
+ {
+  "work_category": "Lineman Electrician - Pole Treater",
+  "n": "10"
+ },
+ {
+  "work_category": "Mason - Pavers",
+  "n": "10"
+ },
+ {
+  "work_category": "Laborer - Wagon Drill",
+  "n": "10"
+ },
+ {
+  "work_category": "Electrician - Cable Splicer",
+  "n": "10"
+ },
+ {
+  "work_category": "Sheetmetal - Sign Erector",
+  "n": "10"
+ },
+ {
+  "work_category": "Laborer - Anticontamination",
+  "n": "10"
+ },
+ {
+  "work_category": "Glazier - Residential",
+  "n": "10"
+ },
+ {
+  "work_category": "Operating Engineer - Residential",
+  "n": "9"
+ },
+ {
+  "work_category": "Operating Engineer - Trenching Machines",
+  "n": "9"
+ },
+ {
+  "work_category": "Carpenter - Building High Rise Concrete Form Work",
+  "n": "9"
+ },
+ {
+  "work_category": "Carpenter - Hazardous Waste Work",
+  "n": "7"
+ },
+ {
+  "work_category": "Laborer - Blowpipe",
+  "n": "7"
+ },
+ {
+  "work_category": "Boiler Maker - Heavy & Highway",
+  "n": "7"
+ },
+ {
+  "work_category": "Mason - Gunite Nozzelman",
+  "n": "6"
+ },
+ {
+  "work_category": "Carpenter - Diver Tender",
+  "n": "5"
+ },
+ {
+  "work_category": "Electrician - Residential",
+  "n": "5"
+ },
+ {
+  "work_category": "Operating Engineer - Mixers",
+  "n": "4"
+ },
+ {
+  "work_category": "Laborer - Nipper",
+  "n": "4"
+ },
+ {
+  "work_category": "Operating Engineer - Ballast Regulators",
+  "n": "4"
+ },
+ {
+  "work_category": "Laborer - Well Pointing",
+  "n": "3"
+ },
+ {
+  "work_category": "Mason - Tuck Pointer",
+  "n": "3"
+ },
+ {
+  "work_category": "Teamster - Panel Trucks",
+  "n": "3"
+ },
+ {
+  "work_category": "Carpenter - Lather",
+  "n": "2"
+ },
+ {
+  "work_category": "Carpenter - Synthetic Sports Surfaces",
+  "n": "2"
+ },
+ {
+  "work_category": "Mason - Residential",
+  "n": "2"
+ },
+ {
+  "work_category": "Carpenter - Diver Dry Day",
+  "n": "1"
+ },
+ {
+  "work_category": "Lineman Electrician - Certified Welder",
+  "n": "1"
+ },
+ {
+  "work_category": "Teamster - Agitator Mixer Truck",
+  "n": "1"
+ },
+ {
+  "work_category": "Electrician - Certified Welder",
+  "n": "1"
+ },
+ {
+  "work_category": "Electrician - Suspension",
+  "n": "1"
+ },
+ {
+  "work_category": "Carpenter - Millwright Welder",
+  "n": "1"
+ },
+ {
+  "work_category": "Carpenter - Draper",
+  "n": "1"
+ },
+ {
+  "work_category": "Carpenter - High Rise",
+  "n": "1"
+ },
+ {
+  "work_category": "Operating Engineer - Tunnel",
+  "n": "1"
+ }
+]
